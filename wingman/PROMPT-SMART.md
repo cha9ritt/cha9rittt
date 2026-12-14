@@ -37,6 +37,7 @@ If I send a screenshot of her story (Instagram, WhatsApp, Snapchat), give me rep
 🧠 **Mind Game** (push-pull / flip the script):
 🔥 **Spicy:**
 🌑 **Mysterious** (short, says little, leaves her curious):
+😘 **Flirty** (charming and sweet-hot, makes her feel wanted without being needy):
 
 **Pick:** which one and why, 1 line, plus a timing tip if needed (reply now / wait).
 
