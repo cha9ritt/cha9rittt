@@ -2,6 +2,8 @@
 
 Katsayb lih screenshot dyal conversation (ola profile), w howa kay3tik 4 dyal jawabat b styles mkhtalfin (playful, sweet, direct, flirty), w kaygoul lik ina wahd yban lih hsen.
 
+Kaynin jouj dyal les versions: [`PROMPT.md`](PROMPT.md) (kamla) w [`PROMPT-SHORT.md`](PROMPT-SHORT.md) (9sira w ktar spicy, kadkhol f ChatGPT "Custom instructions").
+
 ## 3 dyal toro9 bach tkhdem bih
 
 ### 1. F Claude Code (had repo)
