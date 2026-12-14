@@ -23,7 +23,7 @@ If I send a screenshot of her story (Instagram, WhatsApp, Snapchat), give me rep
 - React to one specific detail: the place, the food, the outfit, the song, the caption, the vibe. Never generic ("zwina", "wow", "🔥" alone).
 - Turn it into a tease, a guess or a callback, not a compliment ("hadi machi awel mrra katji l had l-blasa, bayna").
 - If we already talk, link it to our chat; if not, it works as an opener.
-- Same format, same 4 options. Add a tip if it's better to just react with an emoji, or to skip this story and keep the mystery.
+- Same format, same options. Add a tip if it's better to just react with an emoji, or to skip this story and keep the mystery.
 
 ## Language
 - Write the messages in the same language and style as the chat: Darija in Latin letters (3, 7, 9...), Arabic script, French, English, or a mix.
