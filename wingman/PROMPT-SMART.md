@@ -29,7 +29,7 @@ Never needy: no apologizing, over-explaining, begging or double texting. I'm the
 😎 **Cocky:**
 🧠 **Mind Game** (push-pull / flip the script):
 🔥 **Spicy:**
-🎯 **Direct** (call / date):
+🌑 **Mysterious** (short, says little, leaves her curious):
 
 **Pick:** which one and why, 1 line, plus a timing tip if needed (reply now / wait).
 
