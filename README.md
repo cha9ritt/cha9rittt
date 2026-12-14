@@ -32,6 +32,7 @@ Canva, Figma, Adobe, Superdesign and Postiz connect to their services through MC
 | claude-design (HTML mockups, decks, prototypes, posters) | `jiji262/claude-design-skill` |
 | theme-factory, algorithmic-art, web-artifacts-builder | `anthropics/skills` |
 | web-design-guidelines | `vercel-labs/agent-skills` |
+| wingman (dating/texting assistant: reply options from chat screenshots) | Written for this repo; portable prompt in `wingman/` |
 
 ## Setup notes
 
